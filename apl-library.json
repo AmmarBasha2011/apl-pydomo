@@ -1,0 +1,20 @@
+{
+  "name": "pydomo",
+  "package": "pydomo",
+  "version": "1.0.0",
+  "title": "مكتبة pydomo — مكتبة pydomo للغة APL للغة APL",
+  "description": "مكتبة pydomo للغة APL. كلمات عربية للغة APL تلف حزمة pydomo.",
+  "entry": "pydomo_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pydomo"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pydomo"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pydomo"
+}
