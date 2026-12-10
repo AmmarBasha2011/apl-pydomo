@@ -3,7 +3,7 @@
  "package": "pydomo",
  "version": "1.0.0",
  "title": "مكتبة pydomo للغة APL",
- "description": "مكتبة pydomo للغة APL. كلمات عربية للغة APL تلف حزمة pydomo.",
+ "description": "إدارة بيانات منصّة Domo بأسماء عربية: العملاء والحسابات والنقل.",
  "entry": "pydomo_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
